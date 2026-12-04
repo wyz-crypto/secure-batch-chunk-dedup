@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.log -text
+*.csv -text
+src/bin/* binary
