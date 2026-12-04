@@ -57,10 +57,8 @@ against the inputs with `cmp`.
 ## Test data
 
 The 12 input files `file1/file2_{100..600}mb.bin` (100–600 MiB each, ~4.1 GiB in total) are **not**
-stored in this repository due to GitHub file-size limits. Two ways to obtain them:
-
-1. Download the `.bin` assets from the **Releases** page (tag `v1.0.0`).
-2. Regenerate them byte-for-byte with the generator (fixed default seed 20260712):
+stored in this repository due to GitHub file-size limits. Regenerate them byte-for-byte with the
+generator (fixed default seed 20260712):
 
 ```bash
 python3 generate_two_files_only.py --output1 file1_200mb.bin \
